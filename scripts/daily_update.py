@@ -161,6 +161,10 @@ def check_categories(site):
             keep.append(name)
         else:
             drop.append(name)
+    # 抖动保护：一次有数据的分类掉到不足七成，说明是接口抖动，整站不动
+    if len(cats) >= 6 and len(keep) < len(cats) * 0.7:
+        print("  ~ %s 本次数据明显偏少（%d/%d），判定抖动，跳过" % (site.get("key"), len(keep), len(cats)))
+        return None, []
     return keep, drop
 
 
