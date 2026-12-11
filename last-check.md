@@ -1,19 +1,37 @@
 # 每日自检 2026-12-11
 
-- 点播：12/13 可用（移出 0，恢复 0）
-- 直播：49/51 个频道现用线路可用（换线 0）
+- 点播：28/31 可用（移出 0，恢复 0）
+- 直播：49/51 个频道现用线路可用（换线 1）
 
-- 站点 subo：正常 847 ms
-- 站点 hongniu：正常 185 ms
-- 站点 jinying：正常 309 ms
-- 站点 guangsu：正常 220 ms
-- 站点 max：正常 263 ms
-- 站点 juliang：正常 1497 ms
-- 站点 muji：正常 1956 ms
+- 站点 juliang：正常 2359 ms
+- 站点 subo：正常 756 ms
+- 站点 hongniu：正常 92 ms
+- 站点 jinying：正常 132 ms
+- 站点 guangsu：正常 93 ms
+- 站点 max：正常 126 ms
+- 站点 muji：正常 1386 ms
 - 站点 jumao：失败(连不上) 
-- 站点 baofeng：正常 550 ms
-- 站点 huya：正常 165 ms
-- 站点 maoyan：正常 3245 ms
-- 站点 qianli：正常 2497 ms
-- 站点 tianya：正常 260 ms
+- 站点 baofeng：正常 429 ms
+- 站点 huya：正常 383 ms
+- 站点 maoyan：正常 598 ms
+- 站点 qianli：失败(连不上) 
+- 站点 tianya：正常 177 ms
+- 站点 ffzy：正常 687 ms
+- 站点 ddmf：正常 855 ms
+- 站点 lovedan：正常 428 ms
+- 站点 apibdzy：正常 171 ms
+- 站点 niuniu：正常 359 ms
+- 站点 diyizy：正常 197 ms
+- 站点 ty5：正常 894 ms
+- 站点 tyapi：正常 179 ms
+- 站点 uku：正常 105 ms
+- 站点 mdzy：正常 151 ms
+- 站点 cxkjg：失败(连不上) 
+- 站点 wsyzy：正常 186 ms
+- 站点 sdzy：正常 203 ms
+- 站点 yayazy：正常 196 ms
+- 站点 zy360：正常 191 ms
+- 站点 hhzy：正常 286 ms
+- 站点 wujin：正常 65 ms
+- 站点 bf2：正常 2732 ms
 - 当天不通的频道：CCTV-16、山西卫视
