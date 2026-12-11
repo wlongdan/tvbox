@@ -31,6 +31,7 @@ RECOVER_LIMIT = 2     # 站点连续成功几次加回
 MIN_SITES = 6         # 站点下限保护
 AUTO_PARK = False     # 站点只报状态、不自动移出（机房视角与家宽差异大，避免误删）
 SWITCH_LIMIT = 3      # 直播现用线路连续失败几次换备用
+AUTO_SWITCH = False   # 直播只在报告里提示、不自动换线（海外机房视角与国内家宽差异大，自动换线会换错）
 MIN_LIVE_RATIO = 0.2  # 当天可用线路低于两成视为网络异常
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
@@ -180,7 +181,7 @@ def check_categories(site):
 
 
 def write_live(groups, path):
-    out = ["#EXTM3U"]
+    out = ['#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"']
     for tname, g in groups.items():
         for u in g["urls"]:
             out.append('#EXTINF:-1 tvg-id="%s" tvg-name="%s" group-title="%s",%s' % (
@@ -321,7 +322,7 @@ def main():
     for t, g in live_groups.items():
         cur = g["urls"][0]
         f = lines_state.get(cur, {}).get("fail_streak", 0)
-        if not live_net_ok or f < SWITCH_LIMIT:
+        if not AUTO_SWITCH or not live_net_ok or f < SWITCH_LIMIT:
             continue
         opts = [(line_res[(t, "pool", u)][1]["cost"], u)
                 for u in (pool_groups.get(t, {}).get("urls") or [])
