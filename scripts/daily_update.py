@@ -37,6 +37,17 @@ CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 DRY = "--dry-run" in sys.argv
 
+OVERSEAS = ("198.204.", "173.208.", "74.91.", "207.56.", "38.75.", "204.12.", "64.64.", "104.143.")
+
+
+def is_overseas(u):
+    """海外中转 IP 在国内家宽上普遍慢或不通，自动换线时排除。"""
+    try:
+        host = u.split("/")[2].split(":")[0]
+    except Exception:
+        return True
+    return host.startswith(OVERSEAS)
+
 
 def get(url, timeout=10, cap=1200000):
     t0 = time.time()
@@ -314,7 +325,8 @@ def main():
             continue
         opts = [(line_res[(t, "pool", u)][1]["cost"], u)
                 for u in (pool_groups.get(t, {}).get("urls") or [])
-                if line_res.get((t, "pool", u), (False, None))[0]]
+                if line_res.get((t, "pool", u), (False, None))[0]
+                and not is_overseas(u)]
         if not opts:
             continue
         opts.sort()
