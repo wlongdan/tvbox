@@ -3,13 +3,13 @@
 一条地址，电视端直接填：
 
 ```
-https://gh-proxy.com/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json?r=12
+https://gh-proxy.com/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json?r=14
 ```
 
 备用（同样内容）：
 
 ```
-https://ghproxy.net/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json?r=12
+https://ghproxy.net/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json?r=14
 ```
 
 > `raw.githubusercontent.com` 家宽 SSL 被拦、`cdn.jsdelivr.net` 命中旧缓存，所以只给上面两条。
@@ -39,9 +39,10 @@ https://ghproxy.net/https://raw.githubusercontent.com/wlongdan/tvbox/main/config
 
 分类覆盖：电影、电视剧、动漫、综艺、纪录片、短剧、少儿、体育赛事、影视解说，以及动作/喜剧/爱情/科幻/恐怖/剧情/战争等类型细分，还有大陆剧/港台剧/日剧/韩剧/美剧/泰剧、中国动漫/日本动漫/欧美动漫等地区细分。
 
-## 直播：51 个频道，149 条线路
+## 直播：50 个频道，139 条线路
 
-- 央视 19 个（CCTV-1~17、CCTV-5+、CGTN），卫视 32 个（含深圳卫视）。
+- 央视 18 个（CCTV-1~15、CCTV-17、CCTV-5+、CGTN），卫视 32 个（含深圳卫视）。
+- 已下线 CCTV-16（奥林匹克频道）：该台全网公开源已全部失效，实测 30 余条线路（央视官方 CDN、移动 OTT、各省 IPTV、IPv6、海外中转）均无法连通，先从节目单移除，等有可用源再恢复。
 - 节目列表里只有台名，没有备注；同一台名写了 2–3 条线路，播放卡了在播放界面点「线路」自己切。
 - 线路 1 是公共 CDN 主线路（首包 60–400ms，机房侧实测可播）；线路 2、3 是各省运营商 IPTV 通道（同网下延迟更低）。
 - 后台备选池在 `live-pool.m3u`，节目列表不显示。
@@ -57,4 +58,5 @@ GitHub Actions 每天 05:07（北京时间）在 GitHub 自己服务器上跑一
 
 ## 更新记录
 
+- 2026-12-15：直播移除 CCTV-16（全网公开源失效），频道 51→50、线路 142→139；恢复 EPG 节目单表头。
 - 2026-12-11：整套重建。点播从 6 个活跃配置仓库（qist/tvbox、liujun/box、hebijunge/tvbox-config 等）汇总 266 个接口，实测 53 个独立域名，只留能真实播放的 10 个。直播改为公共 CDN 主线路 + 运营商备线，51 频道全覆盖。
