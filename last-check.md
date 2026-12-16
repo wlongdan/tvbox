@@ -1,37 +1,37 @@
-# 每日自检 2026-12-15
+# 每日自检 2026-12-16
 
 - 点播：27/31 可用（移出 0，恢复 0）
 - 直播：49/50 个频道现用线路可用（换线 0）
 
-- 站点 juliang：正常 1412 ms
-- 站点 subo：正常 821 ms
-- 站点 hongniu：正常 183 ms
-- 站点 jinying：正常 272 ms
-- 站点 guangsu：正常 166 ms
-- 站点 max：正常 192 ms
-- 站点 muji：正常 1308 ms
+- 站点 juliang：正常 1328 ms
+- 站点 subo：正常 1089 ms
+- 站点 hongniu：正常 299 ms
+- 站点 jinying：正常 419 ms
+- 站点 guangsu：正常 306 ms
+- 站点 max：正常 254 ms
+- 站点 muji：正常 1299 ms
 - 站点 jumao：失败(连不上) 
-- 站点 baofeng：正常 415 ms
-- 站点 huya：正常 148 ms
-- 站点 maoyan：正常 2167 ms
-- 站点 qianli：正常 921 ms
-- 站点 tianya：正常 213 ms
-- 站点 ffzy：正常 135 ms
-- 站点 ddmf：失败(返回异常) 1189 ms
-- 站点 lovedan：失败(返回异常) 585 ms
-- 站点 apibdzy：正常 230 ms
-- 站点 niuniu：正常 452 ms
-- 站点 diyizy：正常 343 ms
-- 站点 ty5：正常 844 ms
-- 站点 tyapi：正常 230 ms
-- 站点 uku：正常 136 ms
-- 站点 mdzy：正常 223 ms
+- 站点 baofeng：正常 417 ms
+- 站点 huya：正常 153 ms
+- 站点 maoyan：正常 568 ms
+- 站点 qianli：正常 887 ms
+- 站点 tianya：正常 224 ms
+- 站点 ffzy：正常 148 ms
+- 站点 ddmf：失败(返回异常) 1299 ms
+- 站点 lovedan：失败(返回异常) 511 ms
+- 站点 apibdzy：正常 218 ms
+- 站点 niuniu：正常 477 ms
+- 站点 diyizy：正常 320 ms
+- 站点 ty5：正常 829 ms
+- 站点 tyapi：正常 235 ms
+- 站点 uku：正常 205 ms
+- 站点 mdzy：正常 186 ms
 - 站点 cxkjg：失败(连不上) 
-- 站点 wsyzy：正常 315 ms
-- 站点 sdzy：正常 204 ms
-- 站点 yayazy：正常 278 ms
-- 站点 zy360：正常 238 ms
-- 站点 hhzy：正常 112 ms
-- 站点 wujin：正常 210 ms
-- 站点 bf2：正常 723 ms
+- 站点 wsyzy：正常 238 ms
+- 站点 sdzy：正常 252 ms
+- 站点 yayazy：正常 247 ms
+- 站点 zy360：正常 204 ms
+- 站点 hhzy：正常 256 ms
+- 站点 wujin：正常 123 ms
+- 站点 bf2：正常 817 ms
 - 当天不通的频道：山西卫视
