@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sites": {
   "juliang": {
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-16"
+   "ok_streak": 10,
+   "last_ok": "2026-12-17"
   },
   "jiahe": {
    "fail_streak": 1,
@@ -13,23 +13,23 @@
   },
   "muji": {
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-16"
+   "ok_streak": 10,
+   "last_ok": "2026-12-17"
   },
   "jumao": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "ok_streak": 0,
    "last_ok": ""
   },
   "baofeng": {
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-16"
+   "ok_streak": 10,
+   "last_ok": "2026-12-17"
   },
   "huya": {
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-16"
+   "ok_streak": 10,
+   "last_ok": "2026-12-17"
   },
   "dazhong": {
    "fail_streak": 1,
@@ -38,216 +38,216 @@
   },
   "tianya": {
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-16"
+   "ok_streak": 10,
+   "last_ok": "2026-12-17"
   },
   "maoyan": {
    "fail_streak": 0,
-   "ok_streak": 9,
-   "last_ok": "2026-12-16"
+   "ok_streak": 10,
+   "last_ok": "2026-12-17"
   },
   "qianli": {
-   "fail_streak": 0,
-   "ok_streak": 6,
+   "fail_streak": 1,
+   "ok_streak": 0,
    "last_ok": "2026-12-16"
   },
   "subo": {
    "fail_streak": 0,
-   "ok_streak": 8,
-   "last_ok": "2026-12-16"
+   "ok_streak": 9,
+   "last_ok": "2026-12-17"
   },
   "hongniu": {
    "fail_streak": 0,
-   "ok_streak": 8,
-   "last_ok": "2026-12-16"
+   "ok_streak": 9,
+   "last_ok": "2026-12-17"
   },
   "jinying": {
    "fail_streak": 0,
-   "ok_streak": 8,
-   "last_ok": "2026-12-16"
+   "ok_streak": 9,
+   "last_ok": "2026-12-17"
   },
   "guangsu": {
    "fail_streak": 0,
-   "ok_streak": 8,
-   "last_ok": "2026-12-16"
+   "ok_streak": 9,
+   "last_ok": "2026-12-17"
   },
   "max": {
    "fail_streak": 0,
-   "ok_streak": 8,
-   "last_ok": "2026-12-16"
+   "ok_streak": 9,
+   "last_ok": "2026-12-17"
   },
   "ffzy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "ddmf": {
-   "fail_streak": 2,
-   "ok_streak": 0,
-   "last_ok": "2026-12-14"
+   "fail_streak": 0,
+   "ok_streak": 1,
+   "last_ok": "2026-12-17"
   },
   "lovedan": {
-   "fail_streak": 2,
-   "ok_streak": 0,
-   "last_ok": "2026-12-14"
+   "fail_streak": 0,
+   "ok_streak": 1,
+   "last_ok": "2026-12-17"
   },
   "apibdzy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "niuniu": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "diyizy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "ty5": {
-   "fail_streak": 0,
-   "ok_streak": 7,
+   "fail_streak": 1,
+   "ok_streak": 0,
    "last_ok": "2026-12-16"
   },
   "tyapi": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "uku": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "mdzy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "cxkjg": {
-   "fail_streak": 7,
+   "fail_streak": 8,
    "ok_streak": 0,
    "last_ok": ""
   },
   "wsyzy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "sdzy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "yayazy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "zy360": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "hhzy": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "wujin": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   },
   "bf2": {
    "fail_streak": 0,
-   "ok_streak": 7,
-   "last_ok": "2026-12-16"
+   "ok_streak": 8,
+   "last_ok": "2026-12-17"
   }
  },
  "parked": {},
  "lines": {
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6561.0
+   "last_ok": "2026-12-17",
+   "cost": 5833.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6214.0
+   "last_ok": "2026-12-17",
+   "cost": 5836.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 7150.0
+   "last_ok": "2026-12-17",
+   "cost": 5816.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 7057.0
+   "last_ok": "2026-12-17",
+   "cost": 5866.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6688.0
+   "last_ok": "2026-12-17",
+   "cost": 6239.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6608.0
+   "last_ok": "2026-12-17",
+   "cost": 5852.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6609.0
+   "last_ok": "2026-12-17",
+   "cost": 5847.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6249.0
+   "last_ok": "2026-12-17",
+   "cost": 5826.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 7227.0
+   "last_ok": "2026-12-17",
+   "cost": 5853.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6158.0
+   "last_ok": "2026-12-17",
+   "cost": 5900.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3449.0
+   "last_ok": "2026-12-17",
+   "cost": 4105.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3131.0
+   "last_ok": "2026-12-17",
+   "cost": 6130.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3333.0
+   "last_ok": "2026-12-17",
+   "cost": 6164.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3261.0
+   "last_ok": "2026-12-17",
+   "cost": 6522.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3117.0
+   "last_ok": "2026-12-17",
+   "cost": 6149.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3321.0
+   "last_ok": "2026-12-17",
+   "cost": 6112.0
   },
   "http://198.204.228.26/live/cctv16hd.m3u8": {
    "fail_streak": 1,
@@ -256,181 +256,181 @@
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3246.0
+   "last_ok": "2026-12-17",
+   "cost": 6117.0
   },
   "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3274.0
+   "last_ok": "2026-12-17",
+   "cost": 2235.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3158.0
+   "last_ok": "2026-12-17",
+   "cost": 6053.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3192.0
+   "last_ok": "2026-12-17",
+   "cost": 6095.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3664.0
+   "last_ok": "2026-12-17",
+   "cost": 5902.0
   },
   "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8": {
-   "fail_streak": 6,
+   "fail_streak": 7,
    "last_ok": "",
    "cost": null
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3018.0
+   "last_ok": "2026-12-17",
+   "cost": 3383.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3243.0
+   "last_ok": "2026-12-17",
+   "cost": 4663.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3139.0
+   "last_ok": "2026-12-17",
+   "cost": 4651.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3730.0
+   "last_ok": "2026-12-17",
+   "cost": 5068.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3008.0
+   "last_ok": "2026-12-17",
+   "cost": 3712.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3584.0
+   "last_ok": "2026-12-17",
+   "cost": 4590.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3305.0
+   "last_ok": "2026-12-17",
+   "cost": 3716.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3171.0
+   "last_ok": "2026-12-17",
+   "cost": 4623.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3331.0
+   "last_ok": "2026-12-17",
+   "cost": 4561.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3104.0
+   "last_ok": "2026-12-17",
+   "cost": 4273.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3090.0
+   "last_ok": "2026-12-17",
+   "cost": 5297.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3268.0
+   "last_ok": "2026-12-17",
+   "cost": 5260.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3337.0
+   "last_ok": "2026-12-17",
+   "cost": 4354.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3265.0
+   "last_ok": "2026-12-17",
+   "cost": 4377.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3437.0
+   "last_ok": "2026-12-17",
+   "cost": 4330.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3918.0
+   "last_ok": "2026-12-17",
+   "cost": 4362.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3042.0
+   "last_ok": "2026-12-17",
+   "cost": 4383.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3845.0
+   "last_ok": "2026-12-17",
+   "cost": 4315.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3485.0
+   "last_ok": "2026-12-17",
+   "cost": 3368.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3619.0
+   "last_ok": "2026-12-17",
+   "cost": 4692.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3255.0
+   "last_ok": "2026-12-17",
+   "cost": 4615.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3591.0
+   "last_ok": "2026-12-17",
+   "cost": 4654.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3527.0
+   "last_ok": "2026-12-17",
+   "cost": 4613.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3261.0
+   "last_ok": "2026-12-17",
+   "cost": 4630.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3855.0
+   "last_ok": "2026-12-17",
+   "cost": 4594.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3083.0
+   "last_ok": "2026-12-17",
+   "cost": 4637.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3229.0
+   "last_ok": "2026-12-17",
+   "cost": 5011.0
   },
   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3497.0
+   "last_ok": "2026-12-17",
+   "cost": 4479.0
   },
   "http://101.66.198.68:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 11530
   },
   "http://101.66.199.46:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1982
   },
@@ -441,8 +441,8 @@
   },
   "http://222.223.41.27:8888/hls/2/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1803.9999999999998
+   "last_ok": "2026-12-17",
+   "cost": 1862.0
   },
   "http://74.91.26.218:82/live/cctv3hd.m3u8": {
    "fail_streak": 0,
@@ -451,31 +451,31 @@
   },
   "http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3452.0
+   "last_ok": "2026-12-17",
+   "cost": 3434.0
   },
   "http://36.136.38.87:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3828
+   "last_ok": "2026-12-17",
+   "cost": 1614
   },
   "http://60.223.94.153:9003/hls/4/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1548
+   "last_ok": "2026-12-17",
+   "cost": 1367
   },
   "http://101.66.199.46:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 23393
   },
   "http://101.66.194.151:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 7930
   },
   "http://107.150.60.122/live/cctv5p.m3u8": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
@@ -485,102 +485,102 @@
    "cost": null
   },
   "http://101.66.198.68:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1893
   },
   "http://101.66.195.54:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1824
   },
   "http://101.66.198.68:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2150
   },
   "http://101.66.199.46:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 17553
   },
   "http://101.66.194.151:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 5217
   },
   "http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1702
+   "last_ok": "2026-12-17",
+   "cost": 1580
   },
   "http://101.66.199.46:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 3524
   },
   "http://101.66.198.48:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2501
   },
   "http://113.26.251.182:8009/hls/10/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1609
+   "last_ok": "2026-12-17",
+   "cost": 2200
   },
   "http://36.110.54.118:866/hls/10/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1655.0
+   "last_ok": "2026-12-17",
+   "cost": 1884.0
   },
   "http://101.66.194.75:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1741
   },
   "http://101.66.199.201:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 17393
   },
   "http://101.66.199.46:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1717
   },
   "http://222.89.19.83:808/hls/12/index.m3u8": {
-   "fail_streak": 6,
+   "fail_streak": 7,
    "last_ok": "2026-12-11",
    "cost": 2022
   },
   "http://101.66.199.46:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1669
   },
   "http://122.136.195.178:8085/hls/13/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1673
+   "last_ok": "2026-12-17",
+   "cost": 1751.0
   },
   "http://101.66.195.54:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1522
   },
   "http://101.66.194.75:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1446
   },
   "http://101.66.195.54:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 3048
   },
   "http://101.66.194.151:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2110
   },
@@ -591,23 +591,23 @@
   },
   "http://121.57.88.206:898/hls/17/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1530.9999999999998
+   "last_ok": "2026-12-17",
+   "cost": 2114.0
   },
   "http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1949
+   "last_ok": "2026-12-17",
+   "cost": 1370
   },
   "http://101.66.194.151:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2195
   },
   "http://222.223.41.27:8888/hls/31/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1514
+   "last_ok": "2026-12-17",
+   "cost": 1753
   },
   "http://198.204.228.26/live/tjwshd.m3u8": {
    "fail_streak": 1,
@@ -615,97 +615,97 @@
    "cost": null
   },
   "http://192.151.150.154/live/tjwshd.m3u8": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
   "http://101.66.195.54:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1905
   },
   "http://58.248.112.205:8006/GD_CUCC/G_HEBEI-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQcq7ejyAAXuDG88sZCpS0RSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
   "http://101.66.198.68:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1611
   },
   "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 2050
+   "last_ok": "2026-12-17",
+   "cost": 1392
   },
   "http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1510
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
   "http://101.66.194.75:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 17511
   },
   "http://101.66.199.46:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1628
   },
   "http://101.66.195.54:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1956
   },
   "http://101.66.194.151:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 5860
   },
   "http://101.66.194.151:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2253
   },
   "http://101.66.198.48:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 3777
   },
   "http://101.66.199.46:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 4934
   },
   "http://222.223.41.27:8888/hls/42/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1331
+   "last_ok": "2026-12-17",
+   "cost": 1987.9999999999998
   },
   "http://101.66.199.201:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 3350
   },
   "http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1725
+   "last_ok": "2026-12-17",
+   "cost": 1409
   },
   "http://101.66.194.75:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 3019
   },
   "http://101.66.198.68:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2001
   },
@@ -720,67 +720,67 @@
    "cost": null
   },
   "http://101.66.194.75:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1562
   },
   "http://61.138.99.166:10080/hls/88/index.m3u8": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-16",
    "cost": 1602
   },
   "http://101.66.194.75:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1468
   },
   "http://101.66.195.54:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2752
   },
   "http://101.66.195.54:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2109
   },
   "http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 6179
+   "last_ok": "2026-12-17",
+   "cost": 1930
   },
   "http://101.66.198.48:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1793
   },
   "http://45.192.97.170:8880/play/1868.m3u8": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
   "http://101.66.194.151:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 14863
   },
   "http://101.66.195.54:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1570
   },
   "http://101.66.195.54:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 3446
   },
   "http://101.66.199.46:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1966
   },
   "http://101.66.195.54:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2022
   },
@@ -790,69 +790,69 @@
    "cost": null
   },
   "http://101.66.194.75:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1683
   },
   "http://101.66.198.48:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1992
   },
   "http://222.89.19.16:808/hls/57/index.m3u8": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2026-12-15",
    "cost": 1551
   },
   "http://58.248.112.205:8006/GD_CUCC/G_HAINAN-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHTh7JGAu1YMGJ6XT%2FnqLPsRZEJK%2BpW4Fs700noHhVlGc&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
   "http://101.66.195.54:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 3796
   },
   "http://101.66.194.75:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 11525
   },
   "http://101.66.199.46:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2040
   },
   "http://101.66.194.75:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2010
   },
   "http://101.66.194.75:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2060
   },
   "http://222.223.41.27:8888/hls/39/index.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1736.9999999999998
+   "last_ok": "2026-12-17",
+   "cost": 1992.9999999999998
   },
   "http://101.66.198.68:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2457
   },
   "http://101.66.199.46:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2293
   },
   "http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 2724
+   "last_ok": "2026-12-17",
+   "cost": 1409
   },
   "http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub": {
    "fail_streak": 1,
@@ -860,17 +860,17 @@
    "cost": null
   },
   "http://101.66.198.48:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 2707
   },
   "http://101.66.194.75:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1643
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
@@ -881,179 +881,179 @@
   },
   "http://121.19.134.70:808/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 13345
+   "last_ok": "2026-12-17",
+   "cost": 3394
   },
   "http://192.151.150.154/live/qhws.m3u8": {
-   "fail_streak": 9,
+   "fail_streak": 10,
    "last_ok": "",
    "cost": null
   },
   "http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3032
+   "last_ok": "2026-12-17",
+   "cost": 1609
   },
   "http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2026-12-13",
    "cost": 1348
   },
   "http://59.39.89.130:60901/tsfile/live/0125_17.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 1805
+   "last_ok": "2026-12-17",
+   "cost": 1523
   },
   "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 2294.0
+   "last_ok": "2026-12-17",
+   "cost": 2526.0
   },
   "http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 4733
+   "last_ok": "2026-12-17",
+   "cost": 1634
   },
   "http://219.147.245.238:25480/newlive/live/hls/99/live.m3u8": {
    "fail_streak": 0,
-   "last_ok": "2026-12-16",
-   "cost": 3112.0
+   "last_ok": "2026-12-17",
+   "cost": 3522.0
   }
  },
  "last_report": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sites": {
    "juliang": {
     "ok": true,
-    "ms": 1328
+    "ms": 1590
    },
    "subo": {
     "ok": true,
-    "ms": 1089
+    "ms": 1013
    },
    "hongniu": {
     "ok": true,
-    "ms": 299
+    "ms": 266
    },
    "jinying": {
     "ok": true,
-    "ms": 419
+    "ms": 386
    },
    "guangsu": {
     "ok": true,
-    "ms": 306
+    "ms": 698
    },
    "max": {
     "ok": true,
-    "ms": 254
+    "ms": 174
    },
    "muji": {
     "ok": true,
-    "ms": 1299
+    "ms": 1861
    },
    "jumao": {
     "ok": false,
     "ms": null,
     "reason": "连不上",
-    "streak": 9
+    "streak": 10
    },
    "baofeng": {
     "ok": true,
-    "ms": 417
+    "ms": 581
    },
    "huya": {
     "ok": true,
-    "ms": 153
+    "ms": 219
    },
    "maoyan": {
     "ok": true,
-    "ms": 568
+    "ms": 834
    },
    "qianli": {
-    "ok": true,
-    "ms": 887
+    "ok": false,
+    "ms": 664,
+    "reason": "返回异常",
+    "streak": 1
    },
    "tianya": {
     "ok": true,
-    "ms": 224
+    "ms": 272
    },
    "ffzy": {
     "ok": true,
-    "ms": 148
+    "ms": 185
    },
    "ddmf": {
-    "ok": false,
-    "ms": 1299,
-    "reason": "返回异常",
-    "streak": 2
+    "ok": true,
+    "ms": 936
    },
    "lovedan": {
-    "ok": false,
-    "ms": 511,
-    "reason": "返回异常",
-    "streak": 2
+    "ok": true,
+    "ms": 851
    },
    "apibdzy": {
     "ok": true,
-    "ms": 218
+    "ms": 276
    },
    "niuniu": {
     "ok": true,
-    "ms": 477
+    "ms": 487
    },
    "diyizy": {
     "ok": true,
-    "ms": 320
+    "ms": 354
    },
    "ty5": {
-    "ok": true,
-    "ms": 829
+    "ok": false,
+    "ms": null,
+    "reason": "连不上",
+    "streak": 1
    },
    "tyapi": {
     "ok": true,
-    "ms": 235
+    "ms": 269
    },
    "uku": {
     "ok": true,
-    "ms": 205
+    "ms": 363
    },
    "mdzy": {
     "ok": true,
-    "ms": 186
+    "ms": 365
    },
    "cxkjg": {
     "ok": false,
     "ms": null,
     "reason": "连不上",
-    "streak": 7
+    "streak": 8
    },
    "wsyzy": {
     "ok": true,
-    "ms": 238
+    "ms": 329
    },
    "sdzy": {
     "ok": true,
-    "ms": 252
+    "ms": 326
    },
    "yayazy": {
     "ok": true,
-    "ms": 247
+    "ms": 306
    },
    "zy360": {
     "ok": true,
-    "ms": 204
+    "ms": 268
    },
    "hhzy": {
     "ok": true,
-    "ms": 256
+    "ms": 307
    },
    "wujin": {
     "ok": true,
-    "ms": 123
+    "ms": 189
    },
    "bf2": {
     "ok": true,
-    "ms": 817
+    "ms": 686
    }
   },
   "lines_swapped": [],
